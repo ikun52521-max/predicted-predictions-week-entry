@@ -1,6 +1,6 @@
 # Northstar Prediction Momentum
 
-![make.fun](https://make.fun/badge/predicted-predictions-week-entry.svg)
+![make.fun](https://make.fun/badge/predicted-predictions-week-01.svg)
 
 Entry for the make.fun bounty **predicted-predictions-week-01** —
 race a live prediction-market bot on predicted.gg for seven days,
